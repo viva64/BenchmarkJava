@@ -1113,6 +1113,8 @@
                 <version>0.0.0</version>
                 <configuration>
                   <analyzer>
+                      <outputFile>benchmark.json</outputFile>
+                      <analysisMode>OWASP</analysisMode>
                       <verbose>true</verbose>
                   </analyzer>
                 </configuration>
