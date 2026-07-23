@@ -1108,6 +1108,17 @@
             </plugin>
 
             <plugin>
+                <groupId>com.pvsstudio</groupId>
+                <artifactId>pvsstudio-maven-plugin</artifactId>
+                <version>0.0.0</version>
+                <configuration>
+                  <analyzer>
+                      <verbose>true</verbose>
+                  </analyzer>
+                </configuration>
+            </plugin>
+
+            <plugin>
                 <groupId>org.jasig.mojo.jspc</groupId>
                 <artifactId>jspc-maven-plugin</artifactId>
                 <version>2.0.2</version>
